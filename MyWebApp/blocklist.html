@@ -72,7 +72,7 @@
     <div class="toast" id="toast"></div>
 
     <script>
-        const API_BASE_URL = "https://128gzb5evxna.shares.zrok.io";
+        const API_BASE_URL = "https://unfixable-abstract-barbecue.ngrok-free.dev";
 
         // --- 防止儲存型XSS：所有使用者輸入的文字，放進HTML之前一律先跳脫 ---
         function escHtml(v) {
@@ -87,6 +87,7 @@
                 config = config || {};
                 config.headers = config.headers || {};
                 config.headers['skip_zrok_interstitial'] = 'true';
+                config.headers['ngrok-skip-browser-warning'] = 'true';
                 const token = localStorage.getItem('access_token');
                 if (token) {
                     config.headers['Authorization'] = 'Bearer ' + token;

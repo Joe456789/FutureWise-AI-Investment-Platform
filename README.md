@@ -29,7 +29,7 @@
 | 資料庫 | MySQL |
 | 前端 | 原生 HTML / CSS / JavaScript（無框架）、Chart.js |
 | App 封裝 | SwiftUI + WKWebView |
-| 部署 | Oracle Cloud VM、pm2、zrok（穩定保留網址） |
+| 部署 | Oracle Cloud VM、pm2、ngrok（固定網址） |
 | 排程 | crontab（平日盤後爬蟲、週六模型重訓） |
 
 ---

@@ -258,7 +258,7 @@
     </div>
 
     <script>
-        const API_BASE_URL = "https://128gzb5evxna.shares.zrok.io";
+        const API_BASE_URL = "https://unfixable-abstract-barbecue.ngrok-free.dev";
 
         // --- JWT Auth Interceptor ---
         const originalFetch = window.fetch;
@@ -268,6 +268,7 @@
                 config = config || {};
                 config.headers = config.headers || {};
                 config.headers['skip_zrok_interstitial'] = 'true';
+                config.headers['ngrok-skip-browser-warning'] = 'true';
                 const token = localStorage.getItem('access_token');
                 if (token) {
                     config.headers['Authorization'] = 'Bearer ' + token;
